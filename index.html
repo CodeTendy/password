@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101820">
+  <title>Frankfurt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <section class="login-card" id="login-card">
+      <div class="eyebrow">A PRIVATE VIEW</div>
+      <h1>Frankfurt</h1>
+      <p class="intro">Enter the password to continue.</p>
+      <form id="login-form">
+        <label for="password">Password</label>
+        <div class="input-row">
+          <input id="password" type="password" inputmode="numeric" autocomplete="off"
+                 placeholder="Enter password" aria-describedby="error" required>
+          <button type="submit">Unlock</button>
+        </div>
+        <p id="error" class="error" role="alert" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="reveal" id="reveal" hidden>
+      <div class="photo-wrap">
+        <img
+          src="https://upload.wikimedia.org/wikipedia/commons/c/c5/Skyline_of_Frankfurt_from_St%C3%A4del.jpg"
+          alt="Frankfurt am Main skyline at night, viewed from the Städel area">
+        <div class="photo-shade"></div>
+        <div class="photo-title">
+          <p class="eyebrow">GERMANY · HESSE</p>
+          <h1>Frankfurt am Main</h1>
+          <p>Where the skyline meets the Main.</p>
+        </div>
+      </div>
+      <p class="credit">
+        Photograph: Gerda Arendt · <a href="https://commons.wikimedia.org/wiki/File:Skyline_of_Frankfurt_from_St%C3%A4del.jpg" target="_blank" rel="noopener">Wikimedia Commons</a> ·
+        <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 1.0</a>
+      </p>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
